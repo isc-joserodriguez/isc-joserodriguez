@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-28T09:35:13.789Z",
+ "generatedAt": "2026-11-29T09:35:20.777Z",
  "sources": {
   "github": "live",
-  "githubAt": "2026-11-28T09:35:13.789Z"
+  "githubAt": "2026-11-29T09:35:20.777Z"
  },
  "user": {
   "login": "isc-joserodriguez",
@@ -15,13 +15,13 @@
   "privateRepos": 38,
   "totalRepos": 177,
   "stars": 6,
-  "yearsOnGitHub": 9.741915189653206
+  "yearsOnGitHub": 9.744653261876696
  },
  "contributions": {
-  "allTime": 13861,
-  "lastYear": 4331,
-  "previousYear": 1362,
-  "yoyGrowth": 2.179882525697504,
+  "allTime": 13958,
+  "lastYear": 4428,
+  "previousYear": 1361,
+  "yoyGrowth": 2.253490080822924,
   "byYear": [
    {
     "year": 2017,
@@ -115,9 +115,9 @@
    },
    {
     "year": 2026,
-    "total": 4157,
-    "commits": 3136,
-    "pullRequests": 591,
+    "total": 4254,
+    "commits": 3232,
+    "pullRequests": 592,
     "issues": 126,
     "reviews": 289,
     "repositories": 15,
@@ -125,11 +125,6 @@
    }
   ],
   "calendar": [
-   {
-    "date": "2025-11-29",
-    "count": 0,
-    "level": 0
-   },
    {
     "date": "2025-11-30",
     "count": 0,
@@ -673,7 +668,7 @@
    {
     "date": "2026-03-18",
     "count": 25,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-03-19",
@@ -693,12 +688,12 @@
    {
     "date": "2026-03-22",
     "count": 77,
-    "level": 4
+    "level": 3
    },
    {
     "date": "2026-03-23",
     "count": 49,
-    "level": 3
+    "level": 2
    },
    {
     "date": "2026-03-24",
@@ -848,7 +843,7 @@
    {
     "date": "2026-04-22",
     "count": 50,
-    "level": 3
+    "level": 2
    },
    {
     "date": "2026-04-23",
@@ -1038,7 +1033,7 @@
    {
     "date": "2026-05-30",
     "count": 24,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-05-31",
@@ -1063,7 +1058,7 @@
    {
     "date": "2026-06-04",
     "count": 24,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-06-05",
@@ -1143,7 +1138,7 @@
    {
     "date": "2026-06-20",
     "count": 50,
-    "level": 3
+    "level": 2
    },
    {
     "date": "2026-06-21",
@@ -1158,7 +1153,7 @@
    {
     "date": "2026-06-23",
     "count": 24,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-06-24",
@@ -1183,7 +1178,7 @@
    {
     "date": "2026-06-28",
     "count": 24,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-06-29",
@@ -1398,12 +1393,12 @@
    {
     "date": "2026-08-10",
     "count": 26,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-08-11",
     "count": 26,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-08-12",
@@ -1503,7 +1498,7 @@
    {
     "date": "2026-08-31",
     "count": 24,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-09-01",
@@ -1588,12 +1583,12 @@
    {
     "date": "2026-09-17",
     "count": 52,
-    "level": 3
+    "level": 2
    },
    {
     "date": "2026-09-18",
     "count": 75,
-    "level": 4
+    "level": 3
    },
    {
     "date": "2026-09-19",
@@ -1798,7 +1793,7 @@
    {
     "date": "2026-10-29",
     "count": 24,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-10-30",
@@ -1808,12 +1803,12 @@
    {
     "date": "2026-10-31",
     "count": 53,
-    "level": 3
+    "level": 2
    },
    {
     "date": "2026-11-01",
     "count": 77,
-    "level": 4
+    "level": 3
    },
    {
     "date": "2026-11-02",
@@ -1933,7 +1928,7 @@
    {
     "date": "2026-11-25",
     "count": 24,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-11-26",
@@ -1947,8 +1942,13 @@
    },
    {
     "date": "2026-11-28",
-    "count": 9,
-    "level": 1
+    "count": 106,
+    "level": 4
+   },
+   {
+    "date": "2026-11-29",
+    "count": 0,
+    "level": 0
    }
   ],
   "monthly": [
@@ -1998,7 +1998,7 @@
    },
    {
     "month": "2026-11",
-    "total": 750
+    "total": 847
    }
   ],
   "weekday": [
@@ -2008,7 +2008,7 @@
    580,
    685,
    941,
-   465
+   562
   ],
   "busiestWeekday": 5,
   "currentStreak": {
@@ -2030,14 +2030,14 @@
    "count": 138
   },
   "activeDays": 311,
-  "dailyAverage": 11.865753424657534,
+  "dailyAverage": 12.131506849315068,
   "windowDays": 365
  },
  "pullRequests": {
-  "total": 1488,
+  "total": 1489,
   "merged": 1443,
-  "open": 4,
-  "mergeRate": 0.969758064516129
+  "open": 5,
+  "mergeRate": 0.9691067830758898
  },
  "issues": {
   "total": 561
@@ -2047,62 +2047,62 @@
   {
    "name": "JavaScript",
    "color": "#f1e05a",
-   "bytes": 11250978,
-   "share": 0.46888620741706
+   "bytes": 11391565,
+   "share": 0.47062429217233753
   },
   {
    "name": "TypeScript",
    "color": "#3178c6",
    "bytes": 7959108,
-   "share": 0.33169702798661427
+   "share": 0.3288178199240569
   },
   {
    "name": "HTML",
    "color": "#e34c26",
-   "bytes": 2377906,
-   "share": 0.09909959169187527
+   "bytes": 2379837,
+   "share": 0.09831916015144006
   },
   {
    "name": "C#",
    "color": "#7355dd",
    "bytes": 910925,
-   "share": 0.03796293695458167
+   "share": 0.03763340975073105
   },
   {
    "name": "CSS",
    "color": "#663399",
    "bytes": 581128,
-   "share": 0.024218597169407073
-  },
-  {
-   "name": "Shell",
-   "color": "#89e051",
-   "bytes": 268777,
-   "share": 0.011201322069151245
+   "share": 0.024008374061116815
   },
   {
    "name": "PowerShell",
    "color": "#012456",
-   "bytes": 266492,
-   "share": 0.011106094349041225
+   "bytes": 327804,
+   "share": 0.013542698081541994
+  },
+  {
+   "name": "Shell",
+   "color": "#89e051",
+   "bytes": 275054,
+   "share": 0.011363416181988176
   },
   {
    "name": "Go Template",
    "color": "#00ADD8",
    "bytes": 164100,
-   "share": 0.006838892284487584
+   "share": 0.006779529094157
   },
   {
    "name": "MDX",
    "color": "#fcb32c",
    "bytes": 65201,
-   "share": 0.0027172615224916206
+   "share": 0.0026936750546503996
   },
   {
    "name": "SCSS",
    "color": "#c6538c",
    "bytes": 49746,
-   "share": 0.002073172063279216
+   "share": 0.002055176443131835
   }
  ]
 }
