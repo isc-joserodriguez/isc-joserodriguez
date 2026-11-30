@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-29T09:35:20.777Z",
+ "generatedAt": "2026-11-30T09:38:07.829Z",
  "sources": {
   "github": "live",
-  "githubAt": "2026-11-29T09:35:20.777Z"
+  "githubAt": "2026-11-30T09:38:07.829Z"
  },
  "user": {
   "login": "isc-joserodriguez",
@@ -15,13 +15,13 @@
   "privateRepos": 38,
   "totalRepos": 177,
   "stars": 6,
-  "yearsOnGitHub": 9.744653261876696
+  "yearsOnGitHub": 9.747396406222274
  },
  "contributions": {
-  "allTime": 13958,
-  "lastYear": 4428,
+  "allTime": 13961,
+  "lastYear": 4431,
   "previousYear": 1361,
-  "yoyGrowth": 2.253490080822924,
+  "yoyGrowth": 2.2556943423952975,
   "byYear": [
    {
     "year": 2017,
@@ -115,8 +115,8 @@
    },
    {
     "year": 2026,
-    "total": 4254,
-    "commits": 3232,
+    "total": 4257,
+    "commits": 3235,
     "pullRequests": 592,
     "issues": 126,
     "reviews": 289,
@@ -125,11 +125,6 @@
    }
   ],
   "calendar": [
-   {
-    "date": "2025-11-30",
-    "count": 0,
-    "level": 0
-   },
    {
     "date": "2025-12-01",
     "count": 14,
@@ -1947,6 +1942,11 @@
    },
    {
     "date": "2026-11-29",
+    "count": 3,
+    "level": 1
+   },
+   {
+    "date": "2026-11-30",
     "count": 0,
     "level": 0
    }
@@ -1998,11 +1998,11 @@
    },
    {
     "month": "2026-11",
-    "total": 847
+    "total": 850
    }
   ],
   "weekday": [
-   548,
+   551,
    609,
    503,
    580,
@@ -2012,9 +2012,9 @@
   ],
   "busiestWeekday": 5,
   "currentStreak": {
-   "days": 54,
+   "days": 55,
    "start": "2026-10-06",
-   "end": "2026-11-28"
+   "end": "2026-11-29"
   },
   "longestStreak": {
    "days": 61,
@@ -2029,8 +2029,8 @@
    "date": "2026-10-30",
    "count": 138
   },
-  "activeDays": 311,
-  "dailyAverage": 12.131506849315068,
+  "activeDays": 312,
+  "dailyAverage": 12.139726027397261,
   "windowDays": 365
  },
  "pullRequests": {
