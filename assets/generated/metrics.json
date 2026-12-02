@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-01T10:14:13.102Z",
+ "generatedAt": "2026-12-02T09:42:02.460Z",
  "sources": {
   "github": "live",
-  "githubAt": "2026-12-01T10:14:13.102Z"
+  "githubAt": "2026-12-02T09:42:02.460Z"
  },
  "user": {
   "login": "isc-joserodriguez",
@@ -15,13 +15,13 @@
   "privateRepos": 38,
   "totalRepos": 177,
   "stars": 6,
-  "yearsOnGitHub": 9.750202870370371
+  "yearsOnGitHub": 9.75287954280427
  },
  "contributions": {
-  "allTime": 13980,
-  "lastYear": 4436,
-  "previousYear": 1375,
-  "yoyGrowth": 2.2261818181818183,
+  "allTime": 14001,
+  "lastYear": 4435,
+  "previousYear": 1392,
+  "yoyGrowth": 2.1860632183908044,
   "byYear": [
    {
     "year": 2017,
@@ -115,9 +115,9 @@
    },
    {
     "year": 2026,
-    "total": 4276,
-    "commits": 3249,
-    "pullRequests": 596,
+    "total": 4297,
+    "commits": 3264,
+    "pullRequests": 602,
     "issues": 126,
     "reviews": 290,
     "repositories": 15,
@@ -125,11 +125,6 @@
    }
   ],
   "calendar": [
-   {
-    "date": "2025-12-02",
-    "count": 22,
-    "level": 1
-   },
    {
     "date": "2025-12-03",
     "count": 11,
@@ -1947,8 +1942,13 @@
    },
    {
     "date": "2026-12-01",
-    "count": 0,
-    "level": 0
+    "count": 20,
+    "level": 1
+   },
+   {
+    "date": "2026-12-02",
+    "count": 1,
+    "level": 1
    }
   ],
   "monthly": [
@@ -1998,23 +1998,23 @@
    },
    {
     "month": "2026-12",
-    "total": 0
+    "total": 21
    }
   ],
   "weekday": [
    551,
    605,
-   503,
-   580,
+   501,
+   581,
    685,
    950,
    562
   ],
   "busiestWeekday": 5,
   "currentStreak": {
-   "days": 56,
+   "days": 58,
    "start": "2026-10-06",
-   "end": "2026-11-30"
+   "end": "2026-12-02"
   },
   "longestStreak": {
    "days": 61,
@@ -2029,15 +2029,15 @@
    "date": "2026-10-30",
    "count": 138
   },
-  "activeDays": 312,
-  "dailyAverage": 12.153424657534247,
+  "activeDays": 313,
+  "dailyAverage": 12.150684931506849,
   "windowDays": 365
  },
  "pullRequests": {
-  "total": 1493,
-  "merged": 1444,
-  "open": 8,
-  "mergeRate": 0.9671801741460148
+  "total": 1499,
+  "merged": 1451,
+  "open": 7,
+  "mergeRate": 0.9679786524349566
  },
  "issues": {
   "total": 561
