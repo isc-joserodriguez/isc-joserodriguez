@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-10T09:39:46.652Z",
+ "generatedAt": "2026-12-11T09:38:43.218Z",
  "sources": {
   "github": "live",
-  "githubAt": "2026-12-10T09:39:46.652Z"
+  "githubAt": "2026-12-11T09:38:43.218Z"
  },
  "user": {
   "login": "isc-joserodriguez",
@@ -15,13 +15,13 @@
   "privateRepos": 38,
   "totalRepos": 177,
   "stars": 6,
-  "yearsOnGitHub": 9.774778045605496
+  "yearsOnGitHub": 9.777513886290466
  },
  "contributions": {
-  "allTime": 14197,
-  "lastYear": 4558,
-  "previousYear": 1412,
-  "yoyGrowth": 2.228045325779037,
+  "allTime": 14218,
+  "lastYear": 4577,
+  "previousYear": 1413,
+  "yoyGrowth": 2.2392073602264686,
   "byYear": [
    {
     "year": 2017,
@@ -115,21 +115,16 @@
    },
    {
     "year": 2026,
-    "total": 4493,
-    "commits": 3429,
-    "pullRequests": 614,
+    "total": 4514,
+    "commits": 3446,
+    "pullRequests": 616,
     "issues": 134,
-    "reviews": 301,
+    "reviews": 303,
     "repositories": 15,
     "restricted": 0
    }
   ],
   "calendar": [
-   {
-    "date": "2025-12-11",
-    "count": 2,
-    "level": 1
-   },
    {
     "date": "2025-12-12",
     "count": 3,
@@ -1947,7 +1942,12 @@
    },
    {
     "date": "2026-12-10",
-    "count": 5,
+    "count": 24,
+    "level": 1
+   },
+   {
+    "date": "2026-12-11",
+    "count": 2,
     "level": 1
    }
   ],
@@ -1998,7 +1998,7 @@
    },
    {
     "month": "2026-12",
-    "total": 217
+    "total": 238
    }
   ],
   "weekday": [
@@ -2006,20 +2006,20 @@
    623,
    517,
    597,
-   704,
-   957,
+   721,
+   959,
    639
   ],
   "busiestWeekday": 5,
   "currentStreak": {
-   "days": 66,
+   "days": 67,
    "start": "2026-10-06",
-   "end": "2026-12-10"
+   "end": "2026-12-11"
   },
   "longestStreak": {
-   "days": 66,
+   "days": 67,
    "start": "2026-10-06",
-   "end": "2026-12-10"
+   "end": "2026-12-11"
   },
   "bestDay": {
    "date": "2026-10-30",
@@ -2030,14 +2030,14 @@
    "count": 138
   },
   "activeDays": 313,
-  "dailyAverage": 12.487671232876712,
+  "dailyAverage": 12.53972602739726,
   "windowDays": 365
  },
  "pullRequests": {
-  "total": 1511,
-  "merged": 1463,
-  "open": 7,
-  "mergeRate": 0.9682329583057577
+  "total": 1513,
+  "merged": 1464,
+  "open": 8,
+  "mergeRate": 0.9676140118968936
  },
  "issues": {
   "total": 569
