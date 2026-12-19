@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T09:35:32.135Z",
+ "generatedAt": "2026-12-19T09:34:17.288Z",
  "sources": {
   "github": "live",
-  "githubAt": "2026-12-18T09:35:32.135Z"
+  "githubAt": "2026-12-19T09:34:17.288Z"
  },
  "user": {
   "login": "isc-joserodriguez",
@@ -15,13 +15,13 @@
   "privateRepos": 38,
   "totalRepos": 177,
   "stars": 6,
-  "yearsOnGitHub": 9.796672786745507
+  "yearsOnGitHub": 9.79940826577433
  },
  "contributions": {
-  "allTime": 15003,
-  "lastYear": 5338,
-  "previousYear": 1413,
-  "yoyGrowth": 2.7777777777777777,
+  "allTime": 15044,
+  "lastYear": 5379,
+  "previousYear": 1409,
+  "yoyGrowth": 2.817601135557133,
   "byYear": [
    {
     "year": 2017,
@@ -115,21 +115,16 @@
    },
    {
     "year": 2026,
-    "total": 5299,
-    "commits": 4187,
-    "pullRequests": 647,
-    "issues": 138,
+    "total": 5340,
+    "commits": 4225,
+    "pullRequests": 648,
+    "issues": 140,
     "reviews": 312,
     "repositories": 15,
     "restricted": 0
    }
   ],
   "calendar": [
-   {
-    "date": "2025-12-19",
-    "count": 0,
-    "level": 0
-   },
    {
     "date": "2025-12-20",
     "count": 0,
@@ -1947,8 +1942,13 @@
    },
    {
     "date": "2026-12-18",
-    "count": 3,
-    "level": 1
+    "count": 44,
+    "level": 2
+   },
+   {
+    "date": "2026-12-19",
+    "count": 0,
+    "level": 0
    }
   ],
   "monthly": [
@@ -1998,7 +1998,7 @@
    },
    {
     "month": "2026-12",
-    "total": 746
+    "total": 787
    }
   ],
   "weekday": [
@@ -2007,7 +2007,7 @@
    629,
    781,
    861,
-   1031,
+   1072,
    763
   ],
   "busiestWeekday": 5,
@@ -2030,79 +2030,79 @@
    "count": 175
   },
   "activeDays": 314,
-  "dailyAverage": 14.624657534246575,
+  "dailyAverage": 14.736986301369862,
   "windowDays": 365
  },
  "pullRequests": {
-  "total": 1544,
+  "total": 1545,
   "merged": 1490,
-  "open": 13,
-  "mergeRate": 0.9650259067357513
+  "open": 14,
+  "mergeRate": 0.9644012944983819
  },
  "issues": {
-  "total": 573
+  "total": 575
  },
  "repositoriesContributedTo": 3,
  "languages": [
   {
    "name": "JavaScript",
    "color": "#f1e05a",
-   "bytes": 17287371,
-   "share": 0.5674590691960567
+   "bytes": 17307848,
+   "share": 0.5675855437433966
   },
   {
    "name": "TypeScript",
    "color": "#3178c6",
    "bytes": 7959108,
-   "share": 0.2612582339622889
+   "share": 0.26100729807035616
   },
   {
    "name": "HTML",
    "color": "#e34c26",
-   "bytes": 2687248,
-   "share": 0.08820908909625212
+   "bytes": 2696060,
+   "share": 0.08841334180106168
   },
   {
    "name": "C#",
    "color": "#7355dd",
    "bytes": 910925,
-   "share": 0.029901171936867553
+   "share": 0.02987245216357652
   },
   {
    "name": "CSS",
    "color": "#663399",
    "bytes": 581128,
-   "share": 0.019075564119250175
+   "share": 0.019057242232801707
   },
   {
    "name": "PowerShell",
    "color": "#012456",
    "bytes": 336434,
-   "share": 0.011043467771120672
+   "share": 0.011032860631995722
   },
   {
    "name": "Shell",
    "color": "#89e051",
    "bytes": 310167,
-   "share": 0.010181251800249634
+   "share": 0.01017147281084616
   },
   {
    "name": "Go Template",
    "color": "#00ADD8",
    "bytes": 174367,
-   "share": 0.005723608032621549
+   "share": 0.005718110564982131
   },
   {
    "name": "MDX",
    "color": "#fcb32c",
    "bytes": 65201,
-   "share": 0.0021402270345590485
+   "share": 0.002138171368133878
   },
   {
    "name": "SCSS",
    "color": "#c6538c",
    "bytes": 49746,
-   "share": 0.0016329156617409923
+   "share": 0.001631347262759588
   }
  ]
 }
