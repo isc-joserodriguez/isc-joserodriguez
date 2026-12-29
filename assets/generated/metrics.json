@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T09:35:57.890Z",
+ "generatedAt": "2026-12-29T09:34:28.165Z",
  "sources": {
   "github": "live",
-  "githubAt": "2026-12-28T09:35:57.890Z"
+  "githubAt": "2026-12-29T09:34:28.165Z"
  },
  "user": {
   "login": "isc-joserodriguez",
@@ -12,16 +12,16 @@
   "followers": 36,
   "following": 53,
   "publicRepos": 139,
-  "privateRepos": 38,
-  "totalRepos": 177,
+  "privateRepos": 39,
+  "totalRepos": 178,
   "stars": 6,
-  "yearsOnGitHub": 9.82405211074353
+  "yearsOnGitHub": 9.826787118316982
  },
  "contributions": {
-  "allTime": 15206,
-  "lastYear": 5517,
-  "previousYear": 1381,
-  "yoyGrowth": 2.9949312092686458,
+  "allTime": 15284,
+  "lastYear": 5586,
+  "previousYear": 1390,
+  "yoyGrowth": 3.018705035971223,
   "byYear": [
    {
     "year": 2017,
@@ -115,21 +115,16 @@
    },
    {
     "year": 2026,
-    "total": 5502,
-    "commits": 4366,
-    "pullRequests": 662,
-    "issues": 142,
-    "reviews": 317,
-    "repositories": 15,
+    "total": 5580,
+    "commits": 4436,
+    "pullRequests": 667,
+    "issues": 143,
+    "reviews": 318,
+    "repositories": 16,
     "restricted": 0
    }
   ],
   "calendar": [
-   {
-    "date": "2025-12-29",
-    "count": 9,
-    "level": 1
-   },
    {
     "date": "2025-12-30",
     "count": 6,
@@ -1947,8 +1942,13 @@
    },
    {
     "date": "2026-12-28",
-    "count": 0,
-    "level": 0
+    "count": 72,
+    "level": 2
+   },
+   {
+    "date": "2026-12-29",
+    "count": 6,
+    "level": 1
    }
   ],
   "monthly": [
@@ -1998,13 +1998,13 @@
    },
    {
     "month": "2026-12",
-    "total": 949
+    "total": 1027
    }
   ],
   "weekday": [
    591,
-   706,
-   651,
+   769,
+   657,
    820,
    918,
    1064,
@@ -2012,14 +2012,14 @@
   ],
   "busiestWeekday": 5,
   "currentStreak": {
-   "days": 83,
+   "days": 85,
    "start": "2026-10-06",
-   "end": "2026-12-27"
+   "end": "2026-12-29"
   },
   "longestStreak": {
-   "days": 83,
+   "days": 85,
    "start": "2026-10-06",
-   "end": "2026-12-27"
+   "end": "2026-12-29"
   },
   "bestDay": {
    "date": "2026-12-16",
@@ -2029,80 +2029,80 @@
    "date": "2026-12-16",
    "count": 175
   },
-  "activeDays": 319,
-  "dailyAverage": 15.115068493150686,
+  "activeDays": 320,
+  "dailyAverage": 15.304109589041095,
   "windowDays": 365
  },
  "pullRequests": {
-  "total": 1559,
-  "merged": 1503,
+  "total": 1564,
+  "merged": 1508,
   "open": 15,
-  "mergeRate": 0.9640795381654907
+  "mergeRate": 0.9641943734015346
  },
  "issues": {
-  "total": 577
+  "total": 578
  },
  "repositoriesContributedTo": 3,
  "languages": [
   {
    "name": "JavaScript",
    "color": "#f1e05a",
-   "bytes": 17362706,
-   "share": 0.5683446970918282
+   "bytes": 21275448,
+   "share": 0.6133201333668618
   },
   {
    "name": "TypeScript",
    "color": "#3178c6",
    "bytes": 7959108,
-   "share": 0.26053063533882026
+   "share": 0.22944199248078143
   },
   {
    "name": "HTML",
    "color": "#e34c26",
-   "bytes": 2696060,
-   "share": 0.08825187756110103
+   "bytes": 2901878,
+   "share": 0.08365418213399606
   },
   {
    "name": "C#",
    "color": "#7355dd",
    "bytes": 910925,
-   "share": 0.02981789780915334
+   "share": 0.026259782754619716
   },
   {
    "name": "CSS",
    "color": "#663399",
    "bytes": 581128,
-   "share": 0.01902243907899955
+   "share": 0.016752526314050713
   },
   {
    "name": "PowerShell",
    "color": "#012456",
    "bytes": 336434,
-   "share": 0.011012711948321426
+   "share": 0.009698585230691583
   },
   {
    "name": "Shell",
    "color": "#89e051",
-   "bytes": 310167,
-   "share": 0.010152897230586124
+   "bytes": 330979,
+   "share": 0.009541330665358047
   },
   {
    "name": "Go Template",
    "color": "#00ADD8",
    "bytes": 175300,
-   "share": 0.005738208399093867
+   "share": 0.00505347851566796
   },
   {
    "name": "MDX",
    "color": "#fcb32c",
    "bytes": 65201,
-   "share": 0.0021342665477998815
+   "share": 0.0018795884352542308
   },
   {
    "name": "SCSS",
    "color": "#c6538c",
    "bytes": 49746,
-   "share": 0.0016283680263623702
+   "share": 0.0014340578564770014
   }
  ]
 }
