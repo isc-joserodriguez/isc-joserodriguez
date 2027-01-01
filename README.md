@@ -109,7 +109,7 @@
   <img src="./assets/sections/credentials.svg" width="100%" alt="07 Credentials: Always learning." />
 </picture>
 <p align="center">
-<a href="https://www.credly.com/users/isc-joserodriguez/badges"><img src="./assets/generated/credentials.svg" width="100%" alt="5 Credly badges: MongoDB Overview: Core Concepts and Architecture (MongoDB, Sep 2026); Coach Online Tech - 2022 (Utel Universidad, Sep 2022); Reconocimiento a la trayectoria 2022 (Utel Universidad, Apr 2022); Full Stack JavaScript Santander Universidades (BEDU, Aug 2021); Prototype - Full Stack JavaScript Santander Universidades (BEDU, Aug 2021)." /></a>
+<a href="https://www.credly.com/users/isc-joserodriguez/badges"><img src="./assets/generated/credentials.svg" width="100%" alt="12 Credly badges: Building AI-Powered Search with MongoDB Vector Search (MongoDB, Dec 2026); From Relational Model (SQL) to MongoDBs Document Model (MongoDB, Dec 2026); MongoDB Aggregation Fundamentals (MongoDB, Dec 2026); Search with MongoDB (MongoDB, Dec 2026); Securing MongoDB Atlas Networking (MongoDB, Dec 2026); MongoDB Indexing Design Fundamentals (MongoDB, Dec 2026); CRUD Operations in MongoDB (MongoDB, Dec 2026); MongoDB Overview: Core Concepts and Architecture (MongoDB, Sep 2026); Coach Online Tech - 2022 (Utel Universidad, Sep 2022); Reconocimiento a la trayectoria 2022 (Utel Universidad, Apr 2022); Full Stack JavaScript Santander Universidades (BEDU, Aug 2021); Prototype - Full Stack JavaScript Santander Universidades (BEDU, Aug 2021)." /></a>
 </p>
 <p align="center">
 <a href="https://www.credly.com/users/isc-joserodriguez/badges"><img src="./assets/buttons/credly.svg" height="44" alt="All badges on Credly" /></a>&nbsp;
@@ -177,6 +177,13 @@ Spec-driven development with multi-agent workflows: a spec and a plan feed an or
 
 #### Credentials
 
+- [Building AI-Powered Search with MongoDB Vector Search](https://www.credly.com/badges/35db7ab6-db27-464d-9ec7-9613808e97eb), MongoDB, Dec 2026
+- [From Relational Model (SQL) to MongoDBs Document Model](https://www.credly.com/badges/05176c59-9cc4-405e-ac6b-6ccfa9d17ba2), MongoDB, Dec 2026
+- [MongoDB Aggregation Fundamentals](https://www.credly.com/badges/fb6e435c-cfd9-4955-abf3-c99efb17033a), MongoDB, Dec 2026
+- [Search with MongoDB](https://www.credly.com/badges/c8cef822-fc08-41ed-a0f4-4b3a5f248ec6), MongoDB, Dec 2026
+- [Securing MongoDB Atlas Networking](https://www.credly.com/badges/664c6eb2-ef38-4e32-9787-0597cb53f43d), MongoDB, Dec 2026
+- [MongoDB Indexing Design Fundamentals](https://www.credly.com/badges/c62e4e33-470c-489f-bf61-52f4424951e5), MongoDB, Dec 2026
+- [CRUD Operations in MongoDB](https://www.credly.com/badges/4d37815a-9efa-4974-a5ea-d0841aac861b), MongoDB, Dec 2026
 - [MongoDB Overview: Core Concepts and Architecture](https://www.credly.com/badges/a0b2686a-0f25-4964-80b0-35d0d047e393), MongoDB, Sep 2026
 - [Coach Online Tech - 2022](https://www.credly.com/badges/1fb6182a-c6d3-44f6-a1b6-2fe790f7313b), Utel Universidad, Sep 2022
 - [Reconocimiento a la trayectoria 2022](https://www.credly.com/badges/6706b658-72b0-437a-98d5-31e0d35ca871), Utel Universidad, Apr 2022
