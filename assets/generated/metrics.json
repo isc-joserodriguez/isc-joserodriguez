@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-31T09:34:34.696Z",
+ "generatedAt": "2027-01-01T09:34:31.572Z",
  "sources": {
   "github": "live",
-  "githubAt": "2026-12-31T09:34:34.696Z"
+  "githubAt": "2027-01-01T09:34:31.572Z"
  },
  "user": {
   "login": "isc-joserodriguez",
@@ -15,13 +15,13 @@
   "privateRepos": 40,
   "totalRepos": 179,
   "stars": 6,
-  "yearsOnGitHub": 9.832263026846148
+  "yearsOnGitHub": 9.835000778639694
  },
  "contributions": {
-  "allTime": 15392,
-  "lastYear": 5688,
+  "allTime": 15425,
+  "lastYear": 5721,
   "previousYear": 1391,
-  "yoyGrowth": 3.0891445003594535,
+  "yoyGrowth": 3.112868439971244,
   "byYear": [
    {
     "year": 2017,
@@ -115,21 +115,26 @@
    },
    {
     "year": 2026,
-    "total": 5688,
-    "commits": 4510,
-    "pullRequests": 690,
+    "total": 5718,
+    "commits": 4532,
+    "pullRequests": 698,
     "issues": 152,
     "reviews": 319,
     "repositories": 17,
     "restricted": 0
+   },
+   {
+    "year": 2027,
+    "total": 3,
+    "commits": 2,
+    "pullRequests": 1,
+    "issues": 0,
+    "reviews": 0,
+    "repositories": 0,
+    "restricted": 0
    }
   ],
   "calendar": [
-   {
-    "date": "2026-01-01",
-    "count": 0,
-    "level": 0
-   },
    {
     "date": "2026-01-02",
     "count": 8,
@@ -1947,15 +1952,16 @@
    },
    {
     "date": "2026-12-31",
-    "count": 2,
+    "count": 32,
+    "level": 1
+   },
+   {
+    "date": "2027-01-01",
+    "count": 3,
     "level": 1
    }
   ],
   "monthly": [
-   {
-    "month": "2026-01",
-    "total": 154
-   },
    {
     "month": "2026-02",
     "total": 63
@@ -1998,7 +2004,11 @@
    },
    {
     "month": "2026-12",
-    "total": 1135
+    "total": 1165
+   },
+   {
+    "month": "2027-01",
+    "total": 3
    }
   ],
   "weekday": [
@@ -2006,20 +2016,20 @@
    769,
    702,
    875,
-   920,
-   1064,
+   950,
+   1067,
    767
   ],
   "busiestWeekday": 5,
   "currentStreak": {
-   "days": 87,
+   "days": 88,
    "start": "2026-10-06",
-   "end": "2026-12-31"
+   "end": "2027-01-01"
   },
   "longestStreak": {
-   "days": 87,
+   "days": 88,
    "start": "2026-10-06",
-   "end": "2026-12-31"
+   "end": "2027-01-01"
   },
   "bestDay": {
    "date": "2026-12-16",
@@ -2029,15 +2039,15 @@
    "date": "2026-12-16",
    "count": 175
   },
-  "activeDays": 321,
-  "dailyAverage": 15.583561643835617,
+  "activeDays": 322,
+  "dailyAverage": 15.673972602739726,
   "windowDays": 365
  },
  "pullRequests": {
-  "total": 1587,
-  "merged": 1525,
-  "open": 21,
-  "mergeRate": 0.9609325771896661
+  "total": 1596,
+  "merged": 1535,
+  "open": 19,
+  "mergeRate": 0.9617794486215538
  },
  "issues": {
   "total": 587
@@ -2048,61 +2058,61 @@
    "name": "JavaScript",
    "color": "#f1e05a",
    "bytes": 23295419,
-   "share": 0.6014327292487625
+   "share": 0.5882238763794069
   },
   {
    "name": "TypeScript",
    "color": "#3178c6",
-   "bytes": 9677218,
-   "share": 0.2498429254814112
+   "bytes": 9859882,
+   "share": 0.24896817742078556
   },
   {
    "name": "HTML",
    "color": "#e34c26",
    "bytes": 3008932,
-   "share": 0.07768352159211805
+   "share": 0.075977411902402
   },
   {
    "name": "C#",
    "color": "#7355dd",
-   "bytes": 910925,
-   "share": 0.023517933242193624
+   "bytes": 1594902,
+   "share": 0.04027227142320423
   },
   {
    "name": "CSS",
    "color": "#663399",
    "bytes": 584999,
-   "share": 0.0151032932774378
+   "share": 0.014771590047728983
   },
   {
    "name": "Shell",
    "color": "#89e051",
    "bytes": 341385,
-   "share": 0.008813754853458046
+   "share": 0.008620184425005784
   },
   {
    "name": "PowerShell",
    "color": "#012456",
-   "bytes": 336434,
-   "share": 0.008685931720398683
+   "bytes": 339566,
+   "share": 0.00857425353914646
   },
   {
    "name": "PLpgSQL",
    "color": "#336790",
    "bytes": 192226,
-   "share": 0.0049628215664449995
+   "share": 0.004853826533916727
   },
   {
    "name": "Go Template",
    "color": "#00ADD8",
    "bytes": 175300,
-   "share": 0.004525832200627431
+   "share": 0.004426434464617701
   },
   {
    "name": "MDX",
    "color": "#fcb32c",
    "bytes": 65201,
-   "share": 0.0016833359116549293
+   "share": 0.0016463659642187037
   }
  ]
 }
